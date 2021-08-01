@@ -1,4 +1,6 @@
-**ONLY RELEASE THE NEXT BRANCH!**
+
+
+ONLY RELEASE THE **NEXT** BRANCH!
 
 * make sure all [milestones](https://github.com/basnijholt/adaptive-lighting/milestones) are completed
 * Update the version in [custom_components/adaptive_lighting/manifest.json](https://github.com/basnijholt/adaptive-lighting/blob/master/custom_components/adaptive_lighting/manifest.json)
